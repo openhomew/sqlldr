@@ -1,4 +1,4 @@
-# Captive
+# sqlldr
 
 [Imagemagick](http://www.imagemagick.org/) module for [Node](http://nodejs.org/).
 
